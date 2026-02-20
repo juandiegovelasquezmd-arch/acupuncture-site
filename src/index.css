@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-dusty-rose: #DCAE96;
+  --color-gold: #D4AF37;
+  --color-off-white: #F9F9F7;
+  --color-charcoal: #333333;
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Lato", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-off-white text-charcoal font-sans;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-serif;
+  }
+}
